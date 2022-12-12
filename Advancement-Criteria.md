@@ -6,7 +6,7 @@ You can find documentation about vanilla advancement predicates here: https://mi
 Every few seconds Starry Skies runs a check if the player is close to one of Starry's spheres. The closest sphere is ran against this advancement criterion.
 
 ### Properties
-* "ids":  A list of spheroid identifiers. If the player is close to any one of these the criterion returns true. If the list is empty it will return true if the player is close to any spheroid.
+* `ids`:  A list of spheroid identifiers. If the player is close to any one of these the criterion returns true. If the list is empty it will return true if the player is close to any spheroid.
 
 ### Example
 ```
