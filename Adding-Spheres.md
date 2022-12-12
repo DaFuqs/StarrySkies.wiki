@@ -48,10 +48,10 @@ While a sphere of type `simple` will only ever consist of a single block, the ty
 
 Here are the ones you will most often be tinkering with:
 
-### simple
+## simple
 * `block`: The block the sphere consists of
 
-### modular
+## modular
 A simple sphere with modifiable top and bottom blocks, like growing grass on top of dirt, or sand that is supported by a bottom layer of sandstone.
 
 Type Data:
@@ -59,7 +59,7 @@ Type Data:
 * `top_block` (optional): The block used for the top layer
 * `bottom_block` (optional): The block used for the bottom layer
 
-### core
+## core
 "a sphere in a sphere". Most commonly used for ore that is surrounded by stone, but useful for all kinds of stuff
 
 Type Data:
@@ -68,7 +68,7 @@ Type Data:
 * `min_core_size`: The min size the core
 * `max_core_size`: The max size of the core
 
-### shell
+## shell
 "a sphere in a sphere". Most commonly used for wood that is surrounded by matching leaves, but useful for all kinds of stuff
 
 Type Data:
@@ -77,7 +77,7 @@ Type Data:
 * `min_shell_size`: The min size the shell
 * `max_shell_size`: The max size of the shell
 
-### fluid
+## fluid
 A sphere filled with a fluid like water or lava, kept in shape by a solid shell
 
 Type Data:
@@ -89,7 +89,7 @@ Type Data:
 * `max_fill_amount`: The max fill size of this sphere from 0.0 to 1.0
 * `hole_in_bottom_chance`: The chance this sphere has a hole in the bottom from which fluid is flowing down from 0.0 to 1.0
 
-### fluid_core
+## fluid_core
 Pretty much like the fliud variant, but with an additional core floating in the center of the fluid, like magma in lava, or ice in water.
 
 Type Data:
@@ -104,7 +104,7 @@ Type Data:
 * `min_core_size`: The min size the core
 * `max_core_size`: The max size of the core
 
-### shell_core
+## shell_core
 A sphere consisting out of 3 layers: a main part, an outer shell and an inner core.
 
 Type Data:
@@ -117,7 +117,7 @@ Type Data:
 * `max_core_size`: The max size of the core
 
 
-### dungeon
+## dungeon
 Pretty much a vanilla dungeon in sphere form. Consists of a central spawner surrounded by air and a shell
 
 Type Data:
@@ -126,7 +126,7 @@ Type Data:
 * `max_shell_size`: The max amount of layers for the shell
 * `shell_block`: The block the shell will consist of
 
-### cave
+## cave
 Consists of air surrounded by a shell
 
 Type Data:
@@ -138,13 +138,13 @@ Type Data:
 * `cave_floor_block` (optional): The block used for the cave floor
 * `treasure_chest` (optional): An loot table to use for a chest placed in the middle of the cave
 
-### rainbow
+## rainbow
 Takes a lists of blocks and distributes them from first to last forming a gradient of blocks
 
 Type Data:
 * `blocks`: A list of blocks that are distributed so they form a gradient from first to last
 
-### modular_rainbow
+## modular_rainbow
 Pretty much like a rainbow type, but supports top and bottom blocks, like a modular one does.
 
 Type Data:
@@ -152,7 +152,7 @@ Type Data:
 * `top_blocks` (optional): The blocks used for the bottom layer
 * `bottom_blocks` (optional): The blocks used for the bottom layer
 
-### stacked_horizontal
+## stacked_horizontal
 A sphere that consists of a stack of blocks that differ from top to bottom, like creating nationality flags, or for a group of themed blocks
 
 Type Data:
