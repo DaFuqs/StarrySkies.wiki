@@ -3,7 +3,7 @@ Mastered the way of [adding Spheres](https://github.com/DaFuqs/StarrySkies/wiki/
 *Let me tell you a secret.*
 
 ## StarryStateProviders
-All entries in the chapter [adding Spheres](https://github.com/DaFuqs/StarrySkies/wiki/Adding-Spheres-(Starry-Skies-3.x)) that mentioned a `BlockStateProvider` arent BlockStateProviders at all! Well, close to, but still a tad different. Additionally to StateProviders, these entries support the flag `reroll_for_every_pos`, which defaults to `false`.
+All entries in the chapter [adding Spheres](https://github.com/DaFuqs/StarrySkies/wiki/Adding-Spheres-(Starry-Skies-3.x)) that mentioned a `BlockStateProvider` arent BlockStateProviders at all! Well, close to, but still a tad different. Unlike BlockStateProviders, these entries support the flag `reroll_for_every_pos`, which defaults to `false`.
 
 **But what does setting that flag to true?**
 
@@ -97,6 +97,18 @@ Takes a list of block states and alternates through them one after another. That
 Kind of similar to a `minecraft:weighted_state_provider`, but instead of a list of block states with their weight, this one takes a `group` property.
 Instead of you having to copy&paste a `minecraft:weighted_state_provider` for all your spheres, a `spectrum:weighted_block_group_state_provider` pulls the weights from [predefined lists](https://github.com/DaFuqs/StarrySkies/tree/3.0.0-1.21.4/src/main/resources/data/starry_skies/starry_skies/weighted_block_group).
 
+```json
+{
+  "type": "starry_skies:simple",
+  "config": {
+    "reroll_for_every_pos": true,
+    "block": {
+      "type": "starry_skies:weighted_block_group_state_provider",
+      "group": "stones"
+    },
+    [...]
+```
+
 That means if you want to add a new "stone" type block that is referenced all across Starry, you'll just have to add it to the `stones` weighted block group with a file in `/data/<your_pack>/starry_skies/weighted_block_group/` and you are set!
 
 ```json
@@ -110,30 +122,9 @@ That means if you want to add a new "stone" type block that is referenced all ac
 }
 ```
 
-```json
-{
-  "type": "starry_skies:simple",
-  "config": {
-    "reroll_for_every_pos": true,
-    "block": {
-      "type": "starry_skies:weighted_block_group_state_provider",
-      "group": "stones"
-    },
-    [...]
-```
-
 ### Unique Block Groups
-
-```json
-{
-  "group": "deepslates",
-  "blocks": [
-    "techreborn:bauxite_ore",
-    "modern_industrialization:bauxite_ore"
-  ]
-}
-
-w```
+A StateProvider that pulls the first valid entry from a list of blocks. "Dafuq, why is that even useful", you say? Mods.
+The [predefined lists](https://github.com/DaFuqs/StarrySkies/tree/3.0.0-1.21.4/src/main/resources/data/starry_skies/starry_skies/unique_block_group) feature lists of ores for quite a few mods. A `starry_skies:unique_block_group_state_provider` will grab the first one for the set of mods you have installed and uses that for all the spheres. 
 
 ```json
 {
@@ -147,4 +138,15 @@ w```
     [...]
 ```
 
+Want to use another base mod instead? Override the unique block group with a file in `/data/<your_pack>/starry_skies/unique_block_group/` and you are set!
 
+```json
+{
+  "group": "deepslates",
+  "blocks": [
+    "techreborn:bauxite_ore",
+    "modern_industrialization:bauxite_ore"
+  ]
+}
+
+```
