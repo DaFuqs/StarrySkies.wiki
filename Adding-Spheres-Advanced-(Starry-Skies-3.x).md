@@ -50,25 +50,65 @@ This Emerald sphere has a `weighted_state_provider` for its shell: it generates 
 
 Adding `"reroll_for_every_pos": true` will make the sphere evaluate that state provider for every block instead for every sphere instead - in this case picking an weighted entry in that list, giving the sphere a speckled shell instead.
 
-```json
+```json5
 {
   "type": "starry_skies:core",
   "config": {
     "main_block": {
       "type": "minecraft:weighted_state_provider",
-      "reroll_for_every_pos": true,
+      "reroll_for_every_pos": true, // <-- Where the magic happens
       "entries": [...]
 ```
 
 ## New State Proviers
+In addition to vanilla's StateProviders, Starry Skies adds a few new ones:
 - `starry_skies:weighted_block_group_state_provider`
 - `starry_skies:unique_block_group_state_provider`
 - `starry_skies:alternating_state_provider`
 
 ### Alternating State Provider
+Takes a list of block states and alternates through them one after another. That's how the rainbow Spheres are made!
 
+#### Properties
+- `states`: A list of block states
+
+#### Example
+```json
+{
+  "type": "starry_skies:simple",
+  "config": {
+    "block": {
+      "type": "starry_skies:alternating_state_provider",
+      "reroll_for_every_pos": true,
+      "states": [
+        {
+          "Name": "minecraft:white_wool"
+        },
+        {
+          "Name": "minecraft:light_gray_wool"
+        },
+        {
+          "Name": "minecraft:gray_wool"
+        },
+        [...]
+```
 
 ### Weighted Block Groups
+Kind of similar to a `minecraft:weighted_state_provider`, but instead of a list of block states with their weight, this one takes a `group` property.
+Instead of you having to copy&paste a `minecraft:weighted_state_provider` for all your spheres, a `spectrum:weighted_block_group_state_provider` pulls the weights from [predefined lists](https://github.com/DaFuqs/StarrySkies/tree/3.0.0-1.21.4/src/main/resources/data/starry_skies/starry_skies/weighted_block_group).
 
+That means if you want to add a new "stone" type block that is referenced all across Starry, you'll just have to add it to the `stones` weighted block group with a file in `/data/<your_pack>/starry_skies/weighted_block_group/` and you are set!
+
+```json
+{
+  "type": "starry_skies:simple",
+  "config": {
+    "reroll_for_every_pos": true,
+    "block": {
+      "type": "starry_skies:weighted_block_group_state_provider",
+      "group": "stones"
+    },
+    [...]
+```
 
 ### Unique Block Groups
