@@ -2,7 +2,7 @@ Starry Skies adds new advancement criteria - meaning requirements that you  can 
 
 You can find general documentation about how to create advancements [in the Minecraft wiki](https://minecraft.wiki/w/Advancement_definition)
 
-## Spheroid Discovered: "sphere_discovered"
+## Sphere Discovered: "sphere_discovered"
 Every few seconds Starry Skies runs a check if the player is close to one of Starry's spheres. The closest sphere is matched against this advancement criterion.
 
 ### Properties
