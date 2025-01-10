@@ -101,6 +101,17 @@ That means if you want to add a new "stone" type block that is referenced all ac
 
 ```json
 {
+  "group": "deepslates",
+  "blocks": {
+    "minecraft:deepslate": 5.0,
+    "minecraft:cobbled_deepslate": 1.0,
+    "minecraft:infested_deepslate": 0.5
+  }
+}
+```
+
+```json
+{
   "type": "starry_skies:simple",
   "config": {
     "reroll_for_every_pos": true,
@@ -112,3 +123,28 @@ That means if you want to add a new "stone" type block that is referenced all ac
 ```
 
 ### Unique Block Groups
+
+```json
+{
+  "group": "deepslates",
+  "blocks": [
+    "techreborn:bauxite_ore",
+    "modern_industrialization:bauxite_ore"
+  ]
+}
+
+w```
+
+```json
+{
+  "type": "starry_skies:simple",
+  "config": {
+    "reroll_for_every_pos": true,
+    "block": {
+      "type": "starry_skies:unique_block_group_state_provider",
+      "group": "stones"
+    },
+    [...]
+```
+
+
