@@ -61,9 +61,13 @@ Adding `"reroll_for_every_pos": true` will make the sphere evaluate that state p
 ```
 
 ## New State Proviers
-- `starry_skies:`
-- `starry_skies:`
-- `starry_skies:`
+- `starry_skies:weighted_block_group_state_provider`
+- `starry_skies:unique_block_group_state_provider`
+- `starry_skies:alternating_state_provider`
+
+### Alternating State Provider
+
+
 ### Weighted Block Groups
 
 
