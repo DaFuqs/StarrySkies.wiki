@@ -86,6 +86,7 @@ The most simple of spheres, consisting of a single block
 ### Config Values
 * `block` (BlockStateProvider): The block the sphere consists of
 
+
 ## starry_skies:modular
 A sphere with modifiable top and bottom, like grass on top of dirt, or sand that is supported by a bottom layer of sandstone.
 
@@ -93,6 +94,7 @@ A sphere with modifiable top and bottom, like grass on top of dirt, or sand that
 * `main_block` (BlockStateProvider): The block the sphere consists of
 * `top_block` (BlockStateProvider): The block used for the topmost layer
 * `bottom_block` (BlockStateProvider): The block used for the bottommost layer
+
 
 ## starry_skies:core
 "a sphere in a sphere". Most commonly used for ore that is surrounded by stone, but useful for all kinds of stuff.
@@ -102,6 +104,7 @@ A sphere with modifiable top and bottom, like grass on top of dirt, or sand that
 * `core_block` (BlockStateProvider): The block used for the blocks in the center of the sphere
 * `core_radius` (FloatProvider): The radius of the core
 
+
 ## starry_skies:shell
 The sister sphere of `starry_skies:core`. Instead of defining the size of the inner sphere, you are defining the size of the "hull". Most commonly used for wood that is surrounded by matching leaves.
 
@@ -109,6 +112,7 @@ The sister sphere of `starry_skies:core`. Instead of defining the size of the in
 * `main_block` (BlockStateProvider): The block the sphere consists of
 * `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
 * `shell_thickness` (IntProvider): The thickness size the shell
+
 
 ## starry_skies:fluid
 A sphere filled with a fluid like water or lava, kept in shape by a solid shell
@@ -120,63 +124,64 @@ A sphere filled with a fluid like water or lava, kept in shape by a solid shell
 * `fluid_fill_percent` (FloatProvider): How much of the sphere's inner is filled with fluid
 * `hole_in_bottom_chance` (float): A chance between 0.0 to 1.0 that the sphere generates with a hole in the bottom, making fluid spill out
 
+
 ## starry_skies:fluid_core
-Pretty much like the fliud variant, but with an additional core floating in the center of the fluid, like magma in lava, or ice in water.
+Pretty much like the fluid variant, but with an additional core floating in the center, like a magma sphere swimming in lava, or ice in water.
 
 ### Config Values
-* `fluid`: The fluid this sphere is filled with
-* `shell_block`: The block used for the blocks around the center of the sphere
-* `min_shell_size`: The min size the shell
-* `max_shell_size`: The max size of the shell
-* `min_fill_amount`: The min fill size of this sphere from 0.0 to 1.0
-* `max_fill_amount`: The max fill size of this sphere from 0.0 to 1.0
-* `hole_in_bottom_chance`: The chance this sphere has a hole in the bottom from which fluid is flowing down from 0.0 to 1.0
-* `core_block`: The block used for the blocks in the center of the sphere
-* `min_core_size`: The min size the core
-* `max_core_size`: The max size of the core
+* `fluid_block` (BlockState): The fluid this sphere is filled with
+* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
+* `shell_thickness` (IntProvider): The thickness size the shell
+* `fluid_fill_percent` (FloatProvider): How much of the sphere's inner is filled with fluid
+* `hole_in_bottom_chance` (float): A chance between 0.0 to 1.0 that the sphere generates with a hole in the bottom, making fluid spill out
+* `core_block` (BlockStateProvider): The block used for the blocks in the center of the sphere
+* `core_radius` (FloatProvider): The radius of the core
+
 
 ## starry_skies:shell_core
-A sphere consisting out of 3 layers: a main part, an outer shell and an inner core.
+A sphere consisting out of three layers: a main part, an outer shell and an inner core.
 
 ### Config Values
-* `main_block`: The block the sphere consists of
-* `shell_block`: The block used for the blocks around the center of the sphere
-* `min_shell_size`: The min size the shell
-* `max_shell_size`: The max size of the shell
-* `core_block`: The block used for the blocks in the center of the sphere
-* `min_core_size`: The min size the core
-* `max_core_size`: The max size of the core
+* `main_block` (BlockStateProvider): The block the sphere consists of
+* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
+* `shell_thickness` (IntProvider): The thickness size the shell
+* `core_block` (BlockStateProvider): The block used for the blocks in the center of the sphere
+* `core_radius` (FloatProvider): The radius of the core
 
-
-## starry_skies:dungeon
-Pretty much a vanilla dungeon in sphere form. Consists of a central spawner surrounded by air and a shell
-
-### Config Values
-* `entity_type`: The entity the spawner will spawn
-* `min_shell_size`: The min amount of layers for the shell
-* `max_shell_size`: The max amount of layers for the shell
-* `shell_block`: The block the shell will consist of
 
 ## starry_skies:cave
 Consists of air surrounded by a shell
 
 ### Config Values
-* `min_shell_size`: The min amount of layers for the shell
-* `max_shell_size`: The max amount of layers for the shell
-* `shell_block`: The block the shell will consist of
-* `top_block` (optional): The block used for the top layer
-* `bottom_block` (optional): The block used for the bottom layer
-* `cave_floor_block` (optional): The block used for the cave floor
-* `treasure_chest` (optional): An loot table to use for a chest placed in the middle of the cave
+* `shell_block` (BlockStateProvider): The block the sphere consists of
+* `top_block` (BlockStateProvider): The block used for the topmost layer
+* `bottom_block` (BlockStateProvider): The block used for the bottommost layer
+* `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner space
+* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
+* `shell_thickness` (IntProvider): The thickness size the shell
+* `treasure_chest`:
+  * `loot_table` (LootTable ID): the loot table in that sphere's center
+  * `chance` (float): the chance of a chest generating from 0.0-1.0
+
 
 ## starry_skies:dungeon
-Consists of air surrounded by a shell
+A vanilla dungeon in sphere form! Features a central spawner surrounded by air and a shell.
 
 ### Config Values
+* `shell_block` (BlockStateProvider): The block the sphere consists of
+* `top_block` (BlockStateProvider): The block used for the topmost layer
+* `bottom_block` (BlockStateProvider): The block used for the bottommost layer
+* `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner space
+* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
+* `shell_thickness` (IntProvider): The thickness size the shell
+* `entity_type` (EnitityType ID): The entity the spawner will spawn
+* `treasure_chest`: 
+  * `loot_table` (LootTable ID): the loot table in that dungeon sphere's chest
+  * `chance` (float): the chance of a chest generating for each valid inner position from 0.0-1.0
 
 
-## starry_skies:stacked_horizontal
-A sphere that consists of a stack of blocks that differ from top to bottom, like creating nationality flags, or for a group of themed blocks
+## starry_skies:horizontal_stacked
+A sphere that consists of a stack of blocks that variate from top to bottom. Useful for creating nationality flags, or stacking groups of themed blocks
 
 ### Config Values
-* `blocks`: A list of blocks that are stacked equally thick from top to bottom
+* `blocks` (list of BlockStates): The blocks that are stacked with equal thickness from top to bottom
