@@ -154,11 +154,11 @@ Consists of air surrounded by a shell
 
 ### Config Values
 * `shell_block` (BlockStateProvider): The block the sphere consists of
+* `shell_thickness` (IntProvider): The thickness size the shell
 * `top_block` (BlockStateProvider): The block used for the topmost layer
 * `bottom_block` (BlockStateProvider): The block used for the bottommost layer
-* `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner space
+* `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner spac
 * `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
-* `shell_thickness` (IntProvider): The thickness size the shell
 * `treasure_chest`:
   * `loot_table` (LootTable ID): the loot table in that sphere's center
   * `chance` (float): the chance of a chest generating from 0.0-1.0
@@ -169,11 +169,10 @@ A vanilla dungeon in sphere form! Features a central spawner surrounded by air a
 
 ### Config Values
 * `shell_block` (BlockStateProvider): The block the sphere consists of
+* `shell_thickness` (IntProvider): The thickness size the shell
 * `top_block` (BlockStateProvider): The block used for the topmost layer
 * `bottom_block` (BlockStateProvider): The block used for the bottommost layer
 * `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner space
-* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
-* `shell_thickness` (IntProvider): The thickness size the shell
 * `entity_type` (EnitityType ID): The entity the spawner will spawn
 * `treasure_chest`: 
   * `loot_table` (LootTable ID): the loot table in that dungeon sphere's chest
