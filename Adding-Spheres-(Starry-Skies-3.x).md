@@ -158,7 +158,6 @@ Consists of air surrounded by a shell
 * `top_block` (BlockStateProvider): The block used for the topmost layer
 * `bottom_block` (BlockStateProvider): The block used for the bottommost layer
 * `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner spac
-* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
 * `treasure_chest`:
   * `loot_table` (LootTable ID): the loot table in that sphere's center
   * `chance` (float): the chance of a chest generating from 0.0-1.0
