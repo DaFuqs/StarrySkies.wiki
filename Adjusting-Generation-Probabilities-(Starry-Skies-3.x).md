@@ -5,7 +5,7 @@
 - Generation Group: A Generation Group is a set of spheres that share the same 'priority' to generate.
 
 ## How Sphere generation works
-Sphere generation in Starry Skies is split into two steps. Each time a system (a 16x16 chunk collection of spheres) is generated, each sphere generation attempt will:
+Sphere generation in Starry Skies is split into two steps. Each time a system (a 50x50 chunk collection of spheres) is generated, each sphere generation attempt will:
 1. look at the weighted list of Generation Groups in the dimension
 2. and then look at the weighted list of Spheres in that Generation Group
 
