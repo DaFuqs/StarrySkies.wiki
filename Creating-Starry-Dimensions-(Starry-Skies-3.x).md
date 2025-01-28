@@ -40,7 +40,7 @@ Directory: `data/<your_pack>/starry_skies/system_generator/`
 
 ## Creating 1+ Generation Groups
 A Generation Group is a set of spheres that share the same 'priority' to generate, so to speak.
-Each time a system (a 16x16 chunk collection of spheres) is generated, each sphere generation attempt will look at the weighted list of Generation Groups in the dimension and then looks at the weighted list of Spheres in that Generation Group.
+Each time a system (a 50x50 chunk collection of spheres) is generated, each sphere generation attempt will look at the weighted list of Generation Groups in the dimension and then looks at the weighted list of Spheres in that Generation Group.
 
 That makes sure that even if there are 1000 entries in a Generation Group called `ores` and only 2 entries in a Generation Group called `wood`, you can still be sure `wood` and `ore` spheres generate in the ratio of your choice.
 
