@@ -70,7 +70,7 @@ Let's take a look at one of the builtin spheres: the [Sand Sphere](https://githu
 }
 ```
 
-This Sand Sphere is bundled in the path `/data/**starry_skies**/starry_skies/spheres/**overworld/essential/sand**.json`, so it's sphere id will be `starry_skies:overworld/essential/sand`.
+This Sand Sphere is bundled in the path `/data/**starry_skies**/starry_skies/configured_sphere/**overworld/essential/sand**.json`, so it's sphere id will be `starry_skies:overworld/essential/sand`.
 You can locate the sphere by using the command `/starry_skies_locate starry_skies:overworld/essential/sand` to find the next one close by. Works just like the vanilla locate command!
 
 # Sphere Types
