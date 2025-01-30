@@ -44,7 +44,7 @@ Each time a system (a 50x50 chunk collection of spheres) is generated, each sphe
 
 That makes sure that even if there are 1000 entries in a Generation Group called `ores` and only 2 entries in a Generation Group called `wood`, you can still be sure `wood` and `ore` spheres generate in the ratio of your choice.
 
-Directory: `data/<your_pack>/starry_skies/generation_groups/`
+Directory: `data/<your_pack>/starry_skies/generation_group/`
 
 ```json5
 {
