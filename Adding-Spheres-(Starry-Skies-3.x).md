@@ -183,3 +183,17 @@ A sphere that consists of a stack of blocks that variate from top to bottom. Use
 
 ### Config Values
 * `blocks` (list of BlockStates): The blocks that are stacked with equal thickness from top to bottom
+
+
+## starry_skies:structure_interior
+Identical to `starry_skies:shell`, with one big difference: its inside is filled with structures of 9x9x9 size.
+This is how Starry's [Stronghold](https://github.com/DaFuqs/StarrySkies/blob/3.0.0-1.21.4/src/main/resources/data/starry_skies/starry_skies/configured_sphere/overworld/treasure/stronghold.json), Nether Fortress & End City spheres work.
+
+### Config Values
+* `main_block` (BlockStateProvider): The block the sphere consists of
+* `shell_block` (BlockStateProvider): The block used for the blocks around the center of the sphere
+* `shell_thickness` (IntProvider): The thickness size the shell
+* `center_structures` (weighted list of structure ids): Structures that can be selected for the innermost structure position
+* `structures` (weighted list of structure ids): Structures that can be selected for all other positions
+
+The structures referenced in `center_structures` and `structures` need to be 9x9x9 in size.
