@@ -30,7 +30,7 @@ Let's take a look at one of the builtin spheres: the [Sand Sphere](https://githu
     },
 
     "decorators": {
-      // a list of decorators the sphere can spawn with and their chance in %.
+      // a list of decorators the sphere can spawn with and their chance with 1.0 being 100%.
       // This sand sphere can spawn with various types of Suspicious Sand, Cactus, Dead Grass or a Treasure Chest
       // Each entry is rolled individually. So you might see a sphere that has multiple of these, or none at all
       "starry_skies:suspicious_sand_desert_pyramid": 0.03,
