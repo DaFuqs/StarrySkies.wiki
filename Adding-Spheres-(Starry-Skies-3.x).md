@@ -21,7 +21,7 @@ Let's take a look at one of the builtin spheres: the [Sand Sphere](https://githu
     },
     // `main_block` and `bottom_block` here are unique to spheres with type `starry_skies:modular`
     // Other types of sphere might utilize other properties
-    // Everything else belowhere is identical for any sphere type
+    // Everything else below this comment is identical for any sphere type
 
     "size": { // FloatProvider; how big this sphere can get
       "type": "minecraft:uniform",
