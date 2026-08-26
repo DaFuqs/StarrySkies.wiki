@@ -34,6 +34,17 @@ Directory: `data/<your_pack>/starry_skies/system_generator/`
       "z": 16,
       "sphere_id": "starry_skies:spawn/overworld"
     }
+  ],
+  "exclusion_zones": [
+    // a list of areas where no spheres should generate at all
+    {
+      "min_x": -100,
+      "min_y": -100,
+      "min_z": -100,
+      "max_x": 100,
+      "max_y": 100,
+      "max_z": 100
+    }
   ]
 }
 ```
