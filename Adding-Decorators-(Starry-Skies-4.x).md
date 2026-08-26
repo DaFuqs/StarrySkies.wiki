@@ -91,3 +91,26 @@ Replaces a few blocks at the top of the sphere with air and creates an even pool
 * `fluid_block` (BlockState): the fluid used for the pool
 * `loot_table` (Loot Table ID): the loot table used for the chest in the pond
 * `loot_table_chance` (float): chance from 0.0 - 1.0 for the pond to have a loot chest
+
+## `starry_skies:haircut`
+Replaces blocks of the sphere based on direction and depth.
+
+* `towards_direction` (Direction): the direction from which side blocks get replaced
+* `depth` (IntProvider): how many layers in to replace blocks
+* `block` (BlockStateProvider): which block to replace the sphere blocks with
+
+```json
+{
+  "type": "starry_skies:haircut",
+  "config": {
+    "towards_direction": "down",
+    "depth": 4,
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:air"
+      }
+    }
+  }
+}
+```
