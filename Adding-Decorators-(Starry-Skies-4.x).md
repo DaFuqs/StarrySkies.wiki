@@ -92,7 +92,7 @@ Replaces a few blocks at the top of the sphere with air and creates an even pool
 * `loot_table` (Loot Table ID): the loot table used for the chest in the pond
 * `loot_table_chance` (float): chance from 0.0 - 1.0 for the pond to have a loot chest
 
-## `starry_skies:haircut`
+## `starry_skies:replace_blocks`
 Replaces blocks of the sphere based on direction and depth.
 
 * `towards_direction` (Direction): the direction from which side blocks get replaced
@@ -101,7 +101,7 @@ Replaces blocks of the sphere based on direction and depth.
 
 ```json
 {
-  "type": "starry_skies:haircut",
+  "type": "starry_skies:replace_blocks",
   "config": {
     "towards_direction": "down",
     "depth": 4,
