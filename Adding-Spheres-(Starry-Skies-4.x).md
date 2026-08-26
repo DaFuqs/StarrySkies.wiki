@@ -155,9 +155,10 @@ Consists of air surrounded by a shell
 ### Config Values
 * `shell_block` (BlockStateProvider): The block the sphere consists of
 * `shell_thickness` (IntProvider): The thickness size the shell
-* `top_block` (BlockStateProvider): The block used for the topmost layer
-* `bottom_block` (BlockStateProvider): The block used for the bottommost layer
-* `cave_floor_block` (BlockStateProvider): The block used for the floor of the inner space
+* `top_block` (BlockStateProvider; optional): The block used for the topmost layer
+* `bottom_block` (BlockStateProvider; optional): The block used for the bottommost layer
+* `cave_floor_block` (BlockStateProvider; optional): The block used for the floor of the inner space
+* `cave_ceiliing_block` (BlockStateProvider; optional): The block used for the ceiling of the inner space
 
 
 ## starry_skies:horizontal_stacked
